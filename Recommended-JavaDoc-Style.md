@@ -1,7 +1,7 @@
-* Use sentance case, eg: "This is an example of sentence case."
-* However, do NOT use sentace case if a lowercase letter is the name of something. (eg "true")
+* Use sentence case, eg: "This is an example of sentence case."
+* However, do NOT use sentence case if a lowercase letter is the name of something. (eg "true")
 * Leave a gap after the description
-* Use a full stop after every sentance
+* Use a full stop after every sentence
 
 ### Example 1
 ```java
