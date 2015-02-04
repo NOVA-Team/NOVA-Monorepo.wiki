@@ -1,4 +1,4 @@
-* Use sentance case, eg: "This is an example of sentance case."
+* Use sentance case, eg: "This is an example of sentence case."
 * However, do NOT use sentace case if a lowercase letter is the name of something. (eg "true")
 * Leave a gap after the description
 * Use a full stop after every sentance
